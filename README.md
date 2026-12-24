@@ -15,6 +15,10 @@
   <a href="https://discord.gg/m4HZY7xNG3"><img src="https://img.shields.io/discord/000000000?label=discord" alt="Discord" /></a>
 </p>
 
+<p align="center">
+  <a href="https://gist.github.com/DissidentAI/13586888094ffe224583055533c2e876"><img src="https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Buy me a coffee"></a> · <a href="https://github.com/DissidentAI">@DissidentAI</a>
+</p>
+
 <br/>
 
 <div align="center">
